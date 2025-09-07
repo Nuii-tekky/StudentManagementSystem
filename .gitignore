@@ -1,0 +1,150 @@
+# Student Management System - Git Ignore File
+# This file excludes unnecessary files from version control
+
+# ====================
+# NetBeans Specific
+# ====================
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+.nb-gradle/
+
+# ====================
+# Java Compiled Files
+# ====================
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# ====================
+# Java Package Files
+# ====================
+*.jar
+!lib/*.jar
+# Keep library JARs like postgresql driver
+
+# ====================
+# IDE Files
+# ====================
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# ====================
+# Operating System
+# ====================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ====================
+# Java Specific
+# ====================
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+hs_err_pid*
+replay_pid*
+
+
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+
+.gradle
+**/build/
+!src/**/build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+.gradletasknamecache
+
+
+*.db
+*.sqlite
+*.sqlite3
+
+
+*.tmp
+*.bak
+*.swp
+*~.nib
+
+
+docs/_build/
+
+coverage/
+*.cover
+.hypothesis/
+.pytest_cache/
+
+
+.env
+config.properties
+credentials.properties
+secrets.properties
+
+
+build/classes/
+build/generated-sources/
+build/test/classes/
+
+!src/
+!lib/postgresql*.jar
+!README.md
+!LICENSE
+
+
+.git/
+.gitattributes
